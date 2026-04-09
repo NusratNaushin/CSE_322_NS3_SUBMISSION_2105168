@@ -1,0 +1,2 @@
+/usr/bin/ar qc "/home/nidhi/HELP/Buets/CSE 322/ns-allinone-3.45/ns-3.45/build/lib/libscratch-nested-subdir-lib.a" "CMakeFiles/scratch-nested-subdir-lib.dir/lib/scratch-nested-subdir-library-source.cc.o"
+/usr/bin/ranlib "/home/nidhi/HELP/Buets/CSE 322/ns-allinone-3.45/ns-3.45/build/lib/libscratch-nested-subdir-lib.a"
